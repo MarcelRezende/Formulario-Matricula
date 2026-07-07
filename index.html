@@ -28,34 +28,73 @@
         <h1>Formulário de mátricula</h1>
         <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
 
+        <form method="post" enctype="multipart/form-data">
+          <fieldset class="Chieldinfo">
+            <legend>Informações da Criança</legend>
+
+            <div class="input-wrapper">
+              <label for="fullname">Nome completo:</label>
+              <input id="fullname" name="fullname" type="text" placeholder="Qual o nome da criança?">
+            </div>
+
+            <div class="input-wrapper">
+              <label for="birth">Data de Nascimento:</label>
+              <input id="birth" type="date" name="birth" lang="pt-BR">
+            </div>
+
+            <div class="select-wrapper">
+              <label for="gender">Sexo:</label>
+              <select name="gender" id="gender">
+                <option value="male">Masculino</option>
+                <option value="Female">Feminino</option>
+                <option value="NA">Prefiro não responder</option>
+              </select>
+
+              <div class="textarea-wrapper">
+                <label for="medical-info">Informações Médicas</label>
+                <textarea name="medical-info" id="medical-info" cols="30" rows="10"
+                  placeholder="A criança possui alguma condição médica que a escola deve saber? (Se sim específique)"></textarea>
+              </div>
+
+              <div class="droparea-wrapper">
+              <input type="file" id="birth-file" name="birth-file">
+              <img src="assets/cloud-upload.svg" alt="">
+              <p>
+                Clique aqui para <br>
+                selecionar os arquivos
+              </p>
+              </div>
+
+
+
+
+
+            </div>
+
+
+          </fieldset>
+        </form>
       </div>
     </main>
 
-    <aside>
-      <div class="aside-container"></div>
-      <header>
-        <img src="/assets/logo.svg" alt="Logo Estrelas do Amanhã.">
-        <h2>
-          Por que cada momento de
-          <span>aprendizado</span>
-          conta
-        </h2>
-        <p>Inscreva seu filho em nossa escola e veja-o florescer em um ambiente acolhedor, seguro e estimulante.</p>
-      </header>
-
-      <img src="/assets/Illustration.svg" alt="Ilustração de uma professora com crianças prestando atenção.">
-
-  </div>
-  </aside>
-  </div>
-
-
-
-
-
-
-
-
 </body>
+
+<aside>
+  <div class="aside-container"></div>
+  <header>
+    <img src="/assets/logo.svg" alt="Logo Estrelas do Amanhã.">
+    <h2>
+      Por que cada momento de
+      <span>aprendizado</span>
+      conta
+    </h2>
+    <p>Inscreva seu filho em nossa escola e veja-o florescer em um ambiente acolhedor, seguro e estimulante.</p>
+  </header>
+
+  <img src="/assets/Illustration.svg" alt="Ilustração de uma professora com crianças prestando atenção.">
+
+  </div>
+</aside>
+</div>
 
 </html>
